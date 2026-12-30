@@ -7,6 +7,8 @@ Solved
 
 ## My notes
 
+i solved by basic method.
+
 ## History
 
 - 2026-12-30: Solved
