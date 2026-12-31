@@ -5,12 +5,7 @@ class Solution {
 
         int c = edges[1][0], d = edges[1][1];
 
-        if (a == c)
-            return a;
-
-        if (b == d)
-            return b;
-        if (a == d)
+        if (a == c || a == d)
             return a;
 
         return b;
